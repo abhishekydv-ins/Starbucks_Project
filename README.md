@@ -76,4 +76,4 @@ Slicers: Filter by Protein range (Between slider) or by Beverage (dropdown)
 ⚠️ Data note: Both source files are "Similar Data" datasets, so the insights are illustrative and should not be read as official Starbucks figures.
 10. Screenshots / Demos
 
-Show what the dashboard looks like.-()
+Show what the dashboard looks like.-(https://github.com/abhishekydv-ins/Starbucks_Project/blob/main/Starbucks_Dashboard.png)
